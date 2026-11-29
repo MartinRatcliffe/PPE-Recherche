@@ -15,3 +15,7 @@ ORS
 *.bak
 Output/ate/
 *.safetensors
+
+# Experience 3 — generated artifacts and model weights
+Output/rest14_agentic/
+Output/synthetic/rest14_agentic_qwen2.5-7b/
